@@ -12,7 +12,7 @@ Here you'll find presentations from various events where I’ve spoken. Feel fre
 
 ## License
 
-Content is licensed under [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses`
+Content is licensed under [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en)
 
 
 # Speaker Slides – Thorsten Pickhan
@@ -29,4 +29,5 @@ Hier findest du Präsentationen aus verschiedenen Events, die ich als Speaker be
 
 ## Lizenz
 
-Die Inhalte stehen unter der [Creative Commons BY-NC-SA 4.0 Lizenz](https://creativecommons.org/licenses/by-nc-sa
+Die Inhalte stehen unter der  [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.de)
+
